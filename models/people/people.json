@@ -1,0 +1,265 @@
+{
+ "format": "glTF 2.0 binary, Y-up, metres, feet at y=0, character faces +Z, meshopt + WebP",
+ "animations_file": "people_anims.glb",
+ "animations_note": "Clips retargeted from Mesh2Motion CC0 human motion capture onto the shared 27-bone armature. Bone names and rest rotations are identical across all characters; only joint positions differ with proportions. Tracks: rotation on 26 deform bones, translation on root only. Scale root.position tracks by root_motion_scale of the character.",
+ "reference_character": "man_shirt",
+ "reference_hips_height_m": 0.878,
+ "reference_note": "reference_hips_height_m is the hips height of the skeleton the clips were retargeted onto (the shirt man before his joints were fitted to his body, 2026-12-11). Every character, the shirt man included, has root_motion_scale = hips_height_m / reference_hips_height_m.",
+ "clip_fps": 30,
+ "clips": [
+  {
+   "name": "idle",
+   "duration": 4,
+   "loop": true
+  },
+  {
+   "name": "walk",
+   "duration": 1,
+   "loop": true
+  },
+  {
+   "name": "run",
+   "duration": 0.667,
+   "loop": true
+  },
+  {
+   "name": "sit",
+   "duration": 3,
+   "loop": true
+  },
+  {
+   "name": "wave",
+   "duration": 3,
+   "loop": true
+  }
+ ],
+ "clip_notes": {
+  "walk": "CC0 mocap stride on the reference character (~1.30 m/s at timeScale 1, cycle 1.0 s)",
+  "run": "CC0 mocap jog/run stride (~3.6 m/s at timeScale 1, cycle 0.667 s)",
+  "sit": "seated idle loop; root.position drops ~0.41 m on the reference character (scale by root_motion_scale)"
+ },
+ "bones": [
+  "root",
+  "hips",
+  "spine1",
+  "spine2",
+  "spine3",
+  "neck",
+  "head",
+  "clavicle_l",
+  "upperarm_l",
+  "forearm_l",
+  "hand_l",
+  "fingers_l",
+  "thumb_l",
+  "clavicle_r",
+  "upperarm_r",
+  "forearm_r",
+  "hand_r",
+  "fingers_r",
+  "thumb_r",
+  "thigh_l",
+  "shin_l",
+  "foot_l",
+  "toe_l",
+  "thigh_r",
+  "shin_r",
+  "foot_r",
+  "toe_r"
+ ],
+ "material": "authored multi-slot UV-mapped PBR MeshStandardMaterial per character (embedded WebP textures: skin, eyes, eyebrows, hair, woven clothing, footwear); no vertex colors",
+ "characters": [
+  {
+   "name": "man_shirt",
+   "description": "Adult man, blue shirt, charcoal trousers, leather shoes",
+   "files": {
+    "lod0": "man_shirt_lod0.glb",
+    "lod1": "man_shirt_lod1.glb"
+   },
+   "height_m": 1.834,
+   "triangles": {
+    "lod0": 9500,
+    "lod1": 2300
+   },
+   "vertices": {
+    "lod0": 6026,
+    "lod1": 2080
+   },
+   "bytes": {
+    "lod0": 337064,
+    "lod1": 132424
+   },
+   "hips_height_m": 0.99,
+   "root_motion_scale": 1.128,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "man_lungi",
+   "description": "Older village man, off-white cotton shirt, checkered lungi, sandals",
+   "files": {
+    "lod0": "man_lungi_lod0.glb",
+    "lod1": "man_lungi_lod1.glb"
+   },
+   "height_m": 1.714,
+   "triangles": {
+    "lod0": 9499,
+    "lod1": 2300
+   },
+   "vertices": {
+    "lod0": 4946,
+    "lod1": 1313
+   },
+   "bytes": {
+    "lod0": 215232,
+    "lod1": 98252
+   },
+   "hips_height_m": 0.885,
+   "root_motion_scale": 1.008,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "village",
+   "notes": ""
+  },
+  {
+   "name": "woman_sari",
+   "description": "Adult woman, red terracotta woven sari with gold border, maroon blouse, bun, sandals",
+   "files": {
+    "lod0": "woman_sari_lod0.glb",
+    "lod1": "woman_sari_lod1.glb"
+   },
+   "height_m": 1.597,
+   "triangles": {
+    "lod0": 9499,
+    "lod1": 2300
+   },
+   "vertices": {
+    "lod0": 5195,
+    "lod1": 1466
+   },
+   "bytes": {
+    "lod0": 243744,
+    "lod1": 115640
+   },
+   "hips_height_m": 0.84,
+   "root_motion_scale": 0.957,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "woman_salwar",
+   "description": "Adult woman, teal kurta, cream salwar trousers, cream dupatta, braid, sandals",
+   "files": {
+    "lod0": "woman_salwar_lod0.glb",
+    "lod1": "woman_salwar_lod1.glb"
+   },
+   "height_m": 1.488,
+   "triangles": {
+    "lod0": 9479,
+    "lod1": 2284
+   },
+   "vertices": {
+    "lod0": 6097,
+    "lod1": 2225
+   },
+   "bytes": {
+    "lod0": 273764,
+    "lod1": 116236
+   },
+   "hips_height_m": 0.882,
+   "root_motion_scale": 1.005,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "hill_man",
+   "description": "Hill resident, olive padded jacket, dark trousers, knit cap, boots",
+   "files": {
+    "lod0": "hill_man_lod0.glb",
+    "lod1": "hill_man_lod1.glb"
+   },
+   "height_m": 1.698,
+   "triangles": {
+    "lod0": 9499,
+    "lod1": 2299
+   },
+   "vertices": {
+    "lod0": 4968,
+    "lod1": 1325
+   },
+   "bytes": {
+    "lod0": 233056,
+    "lod1": 108280
+   },
+   "hips_height_m": 0.891,
+   "root_motion_scale": 1.015,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "hill",
+   "notes": ""
+  },
+  {
+   "name": "child_school",
+   "description": "School child, white school shirt, navy trousers, black shoes, white socks, backpack",
+   "files": {
+    "lod0": "child_school_lod0.glb",
+    "lod1": "child_school_lod1.glb"
+   },
+   "height_m": 1.142,
+   "triangles": {
+    "lod0": 8498,
+    "lod1": 2199
+   },
+   "vertices": {
+    "lod0": 5389,
+    "lod1": 2107
+   },
+   "bytes": {
+    "lod0": 269828,
+    "lod1": 125792
+   },
+   "hips_height_m": 0.625,
+   "root_motion_scale": 0.712,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  }
+ ]
+}
