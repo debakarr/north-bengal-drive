@@ -1,0 +1,34 @@
+[
+  {
+    "src": "screens/airport.jpg",
+    "caption": "Bagdogra Airport · IXB"
+  },
+  {
+    "src": "screens/sevoke.jpg",
+    "caption": "Sevoke Gorge · Coronation Bridge"
+  },
+  {
+    "src": "screens/tindharia.jpg",
+    "caption": "Tindharia · Hill Cart Road"
+  },
+  {
+    "src": "screens/mirik.jpg",
+    "caption": "Mirik · Sumendu Lake"
+  },
+  {
+    "src": "screens/tingling.jpg",
+    "caption": "Tingling · Darjeeling Tea Gardens"
+  },
+  {
+    "src": "screens/dudhia.jpg",
+    "caption": "Dudhia · Balason Valley"
+  },
+  {
+    "src": "screens/sukna.jpg",
+    "caption": "Sukna · Sal Forest"
+  },
+  {
+    "src": "screens/siliguri.jpg",
+    "caption": "Siliguri · Himalayan Foothills"
+  }
+]
