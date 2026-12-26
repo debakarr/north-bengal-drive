@@ -1,0 +1,393 @@
+{
+ "format": "glTF 2.0 binary, Y-up, metres, feet at y=0, character faces +Z, meshopt + WebP",
+ "animations_file": "people_anims.glb",
+ "animations_note": "Clips retargeted from Mesh2Motion CC0 human motion capture onto the shared 27-bone armature. Bone names and rest rotations are identical across all characters; only joint positions differ with proportions. Tracks: rotation on 26 deform bones, translation on root only. Scale root.position tracks by root_motion_scale of the character.",
+ "reference_character": "man_shirt",
+ "reference_hips_height_m": 0.878,
+ "reference_note": "reference_hips_height_m is the hips height of the skeleton the clips were retargeted onto (the shirt man before his joints were fitted to his body, 2026-12-11). Every character, the shirt man included, has root_motion_scale = hips_height_m / reference_hips_height_m.",
+ "clip_fps": 30,
+ "clips": [
+  {
+   "name": "idle",
+   "duration": 4,
+   "loop": true
+  },
+  {
+   "name": "walk",
+   "duration": 1,
+   "loop": true
+  },
+  {
+   "name": "run",
+   "duration": 0.667,
+   "loop": true
+  },
+  {
+   "name": "sit",
+   "duration": 3,
+   "loop": true
+  },
+  {
+   "name": "wave",
+   "duration": 3,
+   "loop": true
+  }
+ ],
+ "clip_notes": {
+  "walk": "CC0 mocap stride on the reference character (~1.30 m/s at timeScale 1, cycle 1.0 s)",
+  "run": "CC0 mocap jog/run stride (~3.6 m/s at timeScale 1, cycle 0.667 s)",
+  "sit": "seated idle loop; root.position drops ~0.41 m on the reference character (scale by root_motion_scale)"
+ },
+ "bones": [
+  "root",
+  "hips",
+  "spine1",
+  "spine2",
+  "spine3",
+  "neck",
+  "head",
+  "clavicle_l",
+  "upperarm_l",
+  "forearm_l",
+  "hand_l",
+  "fingers_l",
+  "thumb_l",
+  "clavicle_r",
+  "upperarm_r",
+  "forearm_r",
+  "hand_r",
+  "fingers_r",
+  "thumb_r",
+  "thigh_l",
+  "shin_l",
+  "foot_l",
+  "toe_l",
+  "thigh_r",
+  "shin_r",
+  "foot_r",
+  "toe_r"
+ ],
+ "material": "two PBR materials per character sharing one WebP atlas (1024 px LOD0, 512 px LOD1): <name>_skin (skin, eyes, hair, shoes, trims, second garments) and the main garment, <name>_Tint (man_lungi: man_lungi_cloth); ambient occlusion in the vertex colours",
+ "characters": [
+  {
+   "name": "man_shirt",
+   "description": "Adult man in a light blue checked half-sleeve shirt worn untucked, charcoal trousers, leather shoes, side-parted hair and a moustache",
+   "files": {
+    "lod0": "man_shirt_lod0.glb",
+    "lod1": "man_shirt_lod1.glb"
+   },
+   "height_m": 1.671,
+   "triangles": {
+    "lod0": 18134,
+    "lod1": 3859
+   },
+   "vertices": {
+    "lod0": 10333,
+    "lod1": 2824
+   },
+   "bytes": {
+    "lod0": 410496,
+    "lod1": 128760
+   },
+   "hips_height_m": 0.892,
+   "root_motion_scale": 1.016,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "man_lungi",
+   "description": "Older man in a white vest and a blue checked cotton lungi folded in front, red and white checked gamchha over the shoulder, moustache, sandals",
+   "files": {
+    "lod0": "man_lungi_lod0.glb",
+    "lod1": "man_lungi_lod1.glb"
+   },
+   "height_m": 1.654,
+   "triangles": {
+    "lod0": 13607,
+    "lod1": 2955
+   },
+   "vertices": {
+    "lod0": 7759,
+    "lod1": 1923
+   },
+   "bytes": {
+    "lod0": 338568,
+    "lod1": 105288
+   },
+   "hips_height_m": 0.886,
+   "root_motion_scale": 1.009,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "village",
+   "notes": ""
+  },
+  {
+   "name": "woman_sari",
+   "description": "Adult woman in a pleated red sari with a gold border, pallu over the left shoulder, maroon blouse, parted hair in a low bun, sandals",
+   "files": {
+    "lod0": "woman_sari_lod0.glb",
+    "lod1": "woman_sari_lod1.glb"
+   },
+   "height_m": 1.573,
+   "triangles": {
+    "lod0": 14729,
+    "lod1": 2760
+   },
+   "vertices": {
+    "lod0": 8195,
+    "lod1": 1685
+   },
+   "bytes": {
+    "lod0": 340816,
+    "lod1": 89536
+   },
+   "hips_height_m": 0.822,
+   "root_motion_scale": 0.936,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "woman_salwar",
+   "description": "Young woman in a knee-length printed pink kameez with side slits, cream churidar trousers and dupatta, a long plait down the back, flat sandals",
+   "files": {
+    "lod0": "woman_salwar_lod0.glb",
+    "lod1": "woman_salwar_lod1.glb"
+   },
+   "height_m": 1.576,
+   "triangles": {
+    "lod0": 15577,
+    "lod1": 3012
+   },
+   "vertices": {
+    "lod0": 8563,
+    "lod1": 1812
+   },
+   "bytes": {
+    "lod0": 344084,
+    "lod1": 93720
+   },
+   "hips_height_m": 0.842,
+   "root_motion_scale": 0.959,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "hill_man",
+   "description": "Hill man in a quilted navy padded jacket over a grey sweater, dark trousers, walking shoes and a patterned Dhaka topi",
+   "files": {
+    "lod0": "hill_man_lod0.glb",
+    "lod1": "hill_man_lod1.glb"
+   },
+   "height_m": 1.566,
+   "triangles": {
+    "lod0": 15139,
+    "lod1": 3130
+   },
+   "vertices": {
+    "lod0": 8449,
+    "lod1": 1990
+   },
+   "bytes": {
+    "lod0": 360092,
+    "lod1": 107844
+   },
+   "hips_height_m": 0.829,
+   "root_motion_scale": 0.944,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "hill",
+   "notes": ""
+  },
+  {
+   "name": "child_school",
+   "description": "Schoolgirl of about nine in a white half-sleeve shirt, navy pleated skirt and tie, white knee socks, black strap shoes, two plaits with red ribbons and a backpack",
+   "files": {
+    "lod0": "child_school_lod0.glb",
+    "lod1": "child_school_lod1.glb"
+   },
+   "height_m": 1.263,
+   "triangles": {
+    "lod0": 16068,
+    "lod1": 3191
+   },
+   "vertices": {
+    "lod0": 8931,
+    "lod1": 1957
+   },
+   "bytes": {
+    "lod0": 314116,
+    "lod1": 92668
+   },
+   "hips_height_m": 0.679,
+   "root_motion_scale": 0.773,
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "man_young",
+   "files": {
+    "lod0": "man_young_lod0.glb",
+    "lod1": "man_young_lod1.glb"
+   },
+   "description": "Young man in a plain dark red T-shirt, worn blue jeans and canvas trainers, short dark hair and light stubble",
+   "height_m": 1.682,
+   "hips_height_m": 0.901,
+   "root_motion_scale": 1.026,
+   "triangles": {
+    "lod0": 17256,
+    "lod1": 3397
+   },
+   "vertices": {
+    "lod0": 10394,
+    "lod1": 2603
+   },
+   "bytes": {
+    "lod0": 411356,
+    "lod1": 124776
+   },
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "man_kurta",
+   "files": {
+    "lod0": "man_kurta_lod0.glb",
+    "lod1": "man_kurta_lod1.glb"
+   },
+   "description": "Older man in a knee-length cream panjabi with long sleeves, white pajama trousers, sandals, grey hair, a grey moustache and spectacles",
+   "height_m": 1.675,
+   "hips_height_m": 0.904,
+   "root_motion_scale": 1.029,
+   "triangles": {
+    "lod0": 15887,
+    "lod1": 3282
+   },
+   "vertices": {
+    "lod0": 8684,
+    "lod1": 1958
+   },
+   "bytes": {
+    "lod0": 340696,
+    "lod1": 101448
+   },
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town and village",
+   "notes": ""
+  },
+  {
+   "name": "woman_kurti",
+   "files": {
+    "lod0": "woman_kurti_lod0.glb",
+    "lod1": "woman_kurti_lod1.glb"
+   },
+   "description": "Young woman in a short printed teal kurti, blue jeans and flat sandals, long loose dark hair",
+   "height_m": 1.547,
+   "hips_height_m": 0.814,
+   "root_motion_scale": 0.927,
+   "triangles": {
+    "lod0": 16055,
+    "lod1": 4939
+   },
+   "vertices": {
+    "lod0": 9825,
+    "lod1": 3904
+   },
+   "bytes": {
+    "lod0": 373516,
+    "lod1": 154164
+   },
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town",
+   "notes": ""
+  },
+  {
+   "name": "boy_tee",
+   "files": {
+    "lod0": "boy_tee_lod0.glb",
+    "lod1": "boy_tee_lod1.glb"
+   },
+   "description": "Boy of about eleven in a striped yellow T-shirt, khaki shorts and canvas trainers",
+   "height_m": 1.363,
+   "hips_height_m": 0.712,
+   "root_motion_scale": 0.811,
+   "triangles": {
+    "lod0": 14999,
+    "lod1": 3028
+   },
+   "vertices": {
+    "lod0": 9203,
+    "lod1": 2341
+   },
+   "bytes": {
+    "lod0": 367780,
+    "lod1": 116192
+   },
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "wave"
+   ],
+   "use": "town and village",
+   "notes": ""
+  }
+ ]
+}
